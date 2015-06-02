@@ -17,3 +17,14 @@ Welcome to the face_detection wiki!
 </form>
 </body>
 </html>
+
+
+
+1> Install & Configure Tomcat
+https://www.digitalocean.com/community/tutorials/how-to-install-apache-tomcat-7-on-ubuntu-14-04-via-apt-get
+
+2> To make war file
+Command :	jar -cvf projectname.war *
+
+3> Restart Tomcat
+Command : sudo service tomcat7 restart
